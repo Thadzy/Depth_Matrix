@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Data & Large Files (Exclude raw recordings and heavy outputs)
+Raw_Data/
+Clean_Data/
+extracted/
+bag_frames/
+*.bag
+*.mp4
+*.npy
+
+# Output Directories
+auto_out*/
+calib_out/
+color_out*/
+depth_analysis/
+depth_grid_out*/
+detection_out*/
+pipeline_out/
+*.png
+!grid_calib_preview.png
+
+# Configuration/Results (Local artifacts)
+# grid_calib.json
+# block_corners_v2.json

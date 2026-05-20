@@ -1,0 +1,22 @@
+{
+  "corners": {
+    "top_left": [
+      311,
+      95
+    ],
+    "top_right": [
+      646,
+      61
+    ],
+    "bottom_left": [
+      330,
+      412
+    ],
+    "bottom_right": [
+      662,
+      404
+    ]
+  },
+  "warp_size": 600,
+  "source_image": "/Users/thadzy/Documents/01_Projects/FIBOX/ABU_2026/extracted/color/frame_00500.png"
+}
