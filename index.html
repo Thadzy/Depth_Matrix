@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Individual Worksheet - ทัดชัย สุขสราญ</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700;800&family=Kanit:wght@400;600;700&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Sarabun', sans-serif;
+    background: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  .page {
+    width: 1400px;
+    background: white;
+    border: 2px dashed #bbb;
+    padding: 32px 40px 40px;
+    position: relative;
+  }
+
+  /* Header instruction */
+  .instruction {
+    text-align: right;
+    font-size: 15px;
+    color: #e53935;
+    font-weight: 600;
+    margin-bottom: 24px;
+    line-height: 1.6;
+  }
+
+  /* Two-column layout */
+  .templates-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  /* ===== TEMPLATE 1 ===== */
+  .template1 {}
+
+  .mind-map-container {
+    position: relative;
+    width: 100%;
+    height: 420px;
+  }
+
+  .mind-map-container svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .t1-label {
+    font-size: 15px;
+    font-weight: 700;
+    color: #e53935;
+    margin-top: 12px;
+  }
+
+  /* ===== TEMPLATE 2 ===== */
+  .template2 {}
+
+  .ppp-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 6px;
+    margin-top: 0;
+  }
+
+  .ppp-col {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ppp-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 6px;
+    gap: 6px;
+  }
+
+  .ppp-header-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+  }
+
+  .ppp-icon {
+    font-size: 36px;
+  }
+
+  .ppp-arrow {
+    font-size: 28px;
+    color: #333;
+    text-align: center;
+    line-height: 1;
+    margin-bottom: 2px;
+  }
+
+  .ppp-bar {
+    height: 18px;
+    border-radius: 4px 4px 0 0;
+  }
+
+  .bar-people { background: #7986cb; }
+  .bar-product { background: #26a69a; }
+  .bar-process { background: #ffb300; }
+
+  .ppp-content {
+    background: #eeeeee;
+    min-height: 320px;
+    padding: 14px 12px;
+    font-size: 13.5px;
+    line-height: 1.75;
+    color: #222;
+  }
+
+  .ppp-content ul {
+    padding-left: 16px;
+  }
+
+  .ppp-content li {
+    margin-bottom: 6px;
+  }
+
+  .ppp-content strong {
+    color: #1a237e;
+  }
+
+  .name-row {
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+    margin-top: 8px;
+  }
+
+  .t2-label {
+    font-size: 15px;
+    font-weight: 700;
+    color: #e53935;
+    margin-top: 14px;
+    text-align: center;
+  }
+
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="instruction">
+    กล้าเสนอความคิด ไอเดีย ผลงานของตัวเอง เพื่อแนวทางในการตัดสินใจแก้ปัญหาที่ดีที่สุดของกลุ่ม
+  </div>
+
+  <div class="templates-row">
+
+    <!-- TEMPLATE 1: Problem Understanding -->
+    <div class="template1">
+      <div class="mind-map-container">
+        <svg viewBox="0 0 560 420" xmlns="http://www.w3.org/2000/svg">
+          <!-- Center ellipse -->
+          <ellipse cx="280" cy="210" rx="120" ry="65" fill="white" stroke="black" stroke-width="3.5"/>
+          <text x="280" y="200" text-anchor="middle" font-family="Sarabun" font-size="15" font-weight="700" fill="#1a237e">จักรยาน → ไดนาโม</text>
+          <text x="280" y="218" text-anchor="middle" font-family="Sarabun" font-size="13" fill="#333">แจกจ่ายน้ำตามกำลัง</text>
+          <text x="280" y="234" text-anchor="middle" font-family="Sarabun" font-size="13" fill="#333">การผลิตไฟฟ้า</text>
+
+          <!-- Arrow UP -->
+          <line x1="280" y1="145" x2="280" y2="62" stroke="black" stroke-width="2.5"/>
+          <polygon points="280,42 272,66 288,66" fill="black"/>
+          <text x="280" y="36" text-anchor="middle" font-family="Sarabun" font-size="13" font-weight="600" fill="#1565c0">ปัญหา</text>
+          <text x="280" y="52" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">ปั๊มน้ำไม่ทำงาน</text>
+          <text x="280" y="66" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">ไม่มีไฟฟ้า</text>
+
+          <!-- Arrow DOWN -->
+          <line x1="280" y1="275" x2="280" y2="358" stroke="black" stroke-width="2.5"/>
+          <polygon points="280,378 272,354 288,354" fill="black"/>
+          <text x="280" y="392" text-anchor="middle" font-family="Sarabun" font-size="13" font-weight="600" fill="#1565c0">ข้อจำกัด</text>
+          <text x="280" y="408" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">ต้องไม่ใช้ไฟฟ้าจากระบบหลัก</text>
+
+          <!-- Arrow LEFT -->
+          <line x1="160" y1="210" x2="70" y2="210" stroke="black" stroke-width="2.5"/>
+          <polygon points="50,210 74,202 74,218" fill="black"/>
+          <text x="44" y="196" text-anchor="middle" font-family="Sarabun" font-size="13" font-weight="600" fill="#1565c0">แหล่งพลังงาน</text>
+          <text x="44" y="212" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">พลังงานคน</text>
+          <text x="44" y="226" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">(ปั่นจักรยาน)</text>
+
+          <!-- Arrow RIGHT -->
+          <line x1="400" y1="210" x2="490" y2="210" stroke="black" stroke-width="2.5"/>
+          <polygon points="510,210 486,202 486,218" fill="black"/>
+          <text x="520" y="196" text-anchor="middle" font-family="Sarabun" font-size="13" font-weight="600" fill="#1565c0">ผลลัพธ์</text>
+          <text x="520" y="212" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">ส่งน้ำตาม</text>
+          <text x="520" y="226" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">กำลังผลิตจริง</text>
+
+          <!-- Arrow UP-LEFT -->
+          <line x1="185" y1="163" x2="105" y2="96" stroke="black" stroke-width="2.5"/>
+          <polygon points="91,83 103,107 116,96" fill="black"/>
+          <text x="60" y="74" text-anchor="middle" font-family="Sarabun" font-size="13" font-weight="600" fill="#1565c0">อุปกรณ์หลัก</text>
+          <text x="60" y="90" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">มอเตอร์พัดลม</text>
+          <text x="60" y="104" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">+ แบตเตอรี่</text>
+
+          <!-- Arrow UP-RIGHT -->
+          <line x1="375" y1="163" x2="455" y2="96" stroke="black" stroke-width="2.5"/>
+          <polygon points="469,83 457,107 444,96" fill="black"/>
+          <text x="500" y="74" text-anchor="middle" font-family="Sarabun" font-size="13" font-weight="600" fill="#1565c0">ความยุติธรรม</text>
+          <text x="500" y="90" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">แจกน้ำ = สัดส่วน</text>
+          <text x="500" y="104" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">ไฟฟ้าที่ผลิตได้</text>
+
+          <!-- Arrow DOWN-LEFT -->
+          <line x1="185" y1="257" x2="105" y2="324" stroke="black" stroke-width="2.5"/>
+          <polygon points="91,337 103,313 116,324" fill="black"/>
+          <text x="60" y="348" text-anchor="middle" font-family="Sarabun" font-size="13" font-weight="600" fill="#1565c0">ผู้ใช้งาน</text>
+          <text x="60" y="364" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">ผู้อาศัยชั้น 2-30</text>
+          <text x="60" y="378" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">ที่ขาดน้ำ</text>
+
+          <!-- Arrow DOWN-RIGHT -->
+          <line x1="375" y1="257" x2="455" y2="324" stroke="black" stroke-width="2.5"/>
+          <polygon points="469,337 457,313 444,324" fill="black"/>
+          <text x="505" y="348" text-anchor="middle" font-family="Sarabun" font-size="13" font-weight="600" fill="#1565c0">กลไกควบคุม</text>
+          <text x="505" y="364" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">วัดแรงดันไฟ</text>
+          <text x="505" y="378" text-anchor="middle" font-family="Sarabun" font-size="12" fill="#333">→ เปิดวาล์วน้ำ</text>
+        </svg>
+      </div>
+      <div class="t1-label">Template#1 Problem Understanding (Individual)</div>
+    </div>
+
+    <!-- TEMPLATE 2: People–Product–Process -->
+    <div class="template2">
+      <div class="ppp-columns">
+
+        <!-- PEOPLE -->
+        <div class="ppp-col">
+          <div class="ppp-header">
+            <div class="ppp-header-title">People</div>
+            <div class="ppp-icon">👥</div>
+          </div>
+          <div class="ppp-arrow">↓</div>
+          <div class="ppp-bar bar-people"></div>
+          <div class="ppp-content">
+            <ul>
+              <li><strong>ผู้ปั่น:</strong> อาสาสมัครหรือผู้อาศัยในคอนโดที่มีแรง ปั่นจักรยานเพื่อผลิตไฟฟ้า</li>
+              <li><strong>ช่างควบคุม:</strong> 1 คน คอยดูแลระดับแรงดันไฟในแบตเตอรี่และเปิด/ปิดปั๊มน้ำ</li>
+              <li><strong>ทักษะที่ต้องการ:</strong>
+                <ul style="padding-left:14px; margin-top:4px;">
+                  <li>ออกแรงปั่นอย่างต่อเนื่อง</li>
+                  <li>ความรู้พื้นฐานวงจรไฟฟ้า (สำหรับช่าง)</li>
+                </ul>
+              </li>
+              <li><strong>จำนวน:</strong> ผู้ปั่น ~5 คน/รอบ สลับเวร + ช่าง 1 คน</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- PRODUCT -->
+        <div class="ppp-col">
+          <div class="ppp-header">
+            <div class="ppp-header-title">Product</div>
+            <div class="ppp-icon">💡</div>
+          </div>
+          <div class="ppp-arrow">↓</div>
+          <div class="ppp-bar bar-product"></div>
+          <div class="ppp-content">
+            <ul>
+              <li><strong>จักรยานออกกำลังกาย</strong> ติดมอเตอร์พัดลม (ใช้เป็นไดนาโม DC)</li>
+              <li><strong>แบตเตอรี่ GS</strong> สะสมไฟฟ้าจากการปั่น</li>
+              <li><strong>Inverter</strong> แปลง DC → AC ขับปั๊ม 11 kW</li>
+              <li><strong>ปั๊มน้ำ 11 kW</strong> ส่งน้ำขึ้นตึก 30 ชั้น</li>
+              <li><strong>วาล์วควบคุมอัตโนมัติ:</strong> เปิดแจกจ่ายน้ำตามสัดส่วนพลังงานที่ผลิตได้จริง — ชั้นที่รับน้ำได้มากกว่าคือชั้นที่ "จ่าย" พลังงานมากกว่า (fair share)</li>
+              <li><strong>ท่อ uPVC</strong> กระจายน้ำตามชั้น</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- PROCESS -->
+        <div class="ppp-col">
+          <div class="ppp-header">
+            <div class="ppp-header-title">Process</div>
+            <div class="ppp-icon">⚙️</div>
+          </div>
+          <div class="ppp-arrow">↓</div>
+          <div class="ppp-bar bar-process"></div>
+          <div class="ppp-content">
+            <ul>
+              <li><strong>1. ปั่นจักรยาน</strong> → มอเตอร์พัดลมหมุน → ผลิตไฟ DC → ชาร์จแบตเตอรี่</li>
+              <li><strong>2. วัดแรงดัน</strong> ในแบตเตอรี่ถึงเกณฑ์ที่กำหนด → Inverter แปลงเป็น AC</li>
+              <li><strong>3. เปิดปั๊มน้ำ</strong> 11 kW ดันน้ำขึ้นไปถึงชั้น 30</li>
+              <li><strong>4. แจกจ่ายน้ำ</strong> ตามสัดส่วนกำลังไฟฟ้าที่ผลิตได้ต่อรอบ — ยิ่งปั่นมาก ยิ่งได้น้ำมาก</li>
+              <li><strong>5. สลับเวรปั่น</strong> ต่อเนื่อง + ตรวจสอบความร้อนมอเตอร์และแบตเตอรี่</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="name-row">
+        ชื่อ – นามสกุล &nbsp; <strong>ทัดชัย สุขสราญ</strong> &nbsp;&nbsp;&nbsp;&nbsp; รหัสนักศึกษา &nbsp; <strong>67340500016</strong>
+      </div>
+
+      <div class="t2-label">Template #2 People–Product–Process (Individual)</div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

@@ -1,22 +1,22 @@
 {
   "corners": {
     "top_left": [
-      311,
-      95
+      249,
+      107
     ],
     "top_right": [
-      646,
-      61
+      538,
+      106
     ],
     "bottom_left": [
-      330,
-      412
+      211,
+      428
     ],
     "bottom_right": [
-      662,
-      404
+      589,
+      409
     ]
   },
   "warp_size": 600,
-  "source_image": "/Users/thadzy/Documents/01_Projects/FIBOX/ABU_2026/extracted/color/frame_00500.png"
+  "source_image": "/Users/thadzy/Documents/01_Projects/FIBOX/ABU_2026/Depth_Matrix/extracted/color/frame_00215.png"
 }
